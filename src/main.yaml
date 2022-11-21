@@ -13,10 +13,12 @@ $schema: Dialog
          - 你好，欢迎来到Python安装教程。
          - 众所周知，如果想要在本地电脑上运行Python代码，就必须安装Python运行环境。
          - 所以今天我要教你，如何安装Python和VSCode。
-         - 不用感到担心，VSCode是一款新手友好的Python编辑器。
-         - 很多同学自己搜索资料安装python，往往会遇到很多问题，比如下面这些👇
+         - 很多同学自己搜索资料安装Python，往往会遇到很多问题，比如下面这些👇
+        名词解释:
+          - 名词: VSCode
+            解释: 一款新手友好的Python编辑器
     - 图片:
-          地址: https://static.pandateacher.com/jsvRC-CN1r3fli5W_HLfK.png
+        地址: https://static.pandateacher.com/jsvRC-CN1r3fli5W_HLfK.png
     - 发言:
         谁: 吴枫
         说:
